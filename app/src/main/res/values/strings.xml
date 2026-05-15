@@ -1,0 +1,159 @@
+<resources>
+    <string name="app_name">Pratham-Chikitse</string>
+    <string name="emergency_prompt">What is the emergency?</string>
+    <string name="nearby_hospitals">Nearby Hospitals</string>
+    <string name="instructions_label">Instructions:</string>
+    <string name="dos_label">Do\'s:</string>
+    <string name="donts_label">Don\'ts:</string>
+    <string name="listen">Listen</string>
+    <string name="back">Back</string>
+    <string name="step_format">Step %1$d</string>
+    <string name="call_emergency">CALL 108 EMERGENCY</string>
+    <string name="change_language">Change Language</string>
+
+    <!-- Emergency Contacts -->
+    <string name="emergency_contacts">Emergency Contacts</string>
+    <string name="ambulance">Ambulance</string>
+    <string name="police">Police</string>
+    <string name="fire">Fire</string>
+    <string name="nearest_medical_centers">Nearest Medical Centers</string>
+    <string name="call">Call</string>
+    <string name="directions">Directions</string>
+
+    <!-- Hospital Names & Addresses -->
+    <string name="hosp_district">District Hospital</string>
+    <string name="addr_district">Main Road, Hubli</string>
+    <string name="hosp_rural">Rural Health Center</string>
+    <string name="addr_rural">Station Road, Dharwad</string>
+    <string name="hosp_sdm">SDM Medical College</string>
+    <string name="addr_sdm">Sattur, Dharwad</string>
+
+    <!-- Emergency Titles -->
+    <string name="snake_bite">Snake Bite</string>
+    <string name="heart_attack">Heart Attack</string>
+    <string name="fracture">Fracture</string>
+    <string name="choking">Choking</string>
+    <string name="burns">Burns</string>
+    <string name="poisoning">Poisoning</string>
+    <string name="severe_bleeding">Severe Bleeding</string>
+    <string name="unconsciousness">Unconsciousness</string>
+    <string name="seizure">Seizure</string>
+    <string name="allergic_reaction">Allergic Reaction</string>
+    <string name="electrocution">Electrocution</string>
+    <string name="drowning">Drowning</string>
+    <string name="hypothermia">Hypothermia</string>
+    <string name="heat_stroke">Heat Stroke</string>
+    <string name="eye_injury">Eye Injury</string>
+    <string name="head_injury">Head Injury</string>
+    <string name="chest_injury">Chest Injury</string>
+    <string name="abdominal_injury">Abdominal Injury</string>
+    <string name="shock">Shock</string>
+    <string name="asthma_attack">Asthma Attack</string>
+
+    <!-- Snake Bite -->
+    <string name="snake_step1">Keep the person calm and still. Movement can cause the venom to spread faster.</string>
+    <string name="snake_do1">Keep the bite area below the level of the heart.</string>
+    <string name="snake_dont1">Do not use a tourniquet or cut the wound.</string>
+    <string name="snake_step2">Remove any rings or tight clothing as the area may swell.</string>
+    <string name="snake_do2">Note the snake\'s appearance if possible, but don\'t try to catch it.</string>
+    <string name="snake_dont2">Do not try to suck out the venom.</string>
+
+    <!-- Choking -->
+    <string name="choking_step1">Give 5 back blows between the shoulder blades with the heel of your hand.</string>
+    <string name="choking_do1">Ensure the person is leaning forward.</string>
+    <string name="choking_dont1">Do not try to reach for the object if you can\'t see it.</string>
+    <string name="choking_step2">Perform 5 abdominal thrusts (Heimlich maneuver).</string>
+    <string name="choking_do2">Stand behind the person and wrap your arms around their waist.</string>
+    <string name="choking_dont2">Do not perform on infants; use chest thrusts instead.</string>
+
+    <!-- Heart Attack -->
+    <string name="heart_step1">Call for emergency help immediately and have the person sit down.</string>
+    <string name="heart_do1">Loosen any tight clothing.</string>
+    <string name="heart_dont1">Do not leave the person alone.</string>
+
+    <!-- Fracture -->
+    <string name="fracture_step1">Immobilize the injured area. Do not try to realign the bone.</string>
+    <string name="fracture_do1">Apply a cold pack to reduce swelling.</string>
+    <string name="fracture_dont1">Do not move the person if a neck or back injury is suspected.</string>
+
+    <!-- Burns -->
+    <string name="burn_step1">Cool the burn with running cool (not cold) water for at least 10 minutes.</string>
+    <string name="burn_do1">Remove jewelry or tight items before the area swells.</string>
+    <string name="burn_dont1">Do not apply butter, ice, or ointments to the burn.</string>
+
+    <!-- Poisoning -->
+    <string name="poison_step1">Identify the substance swallowed and call a poison control center.</string>
+    <string name="poison_do1">Keep the container for identification.</string>
+    <string name="poison_dont1">Do not induce vomiting unless told to do so by a professional.</string>
+
+    <!-- Severe Bleeding -->
+    <string name="bleed_step1">Apply direct pressure to the wound with a clean cloth or bandage.</string>
+    <string name="bleed_do1">Elevate the injured part above the heart level if possible.</string>
+    <string name="bleed_dont1">Do not remove the cloth if it becomes soaked; add more on top.</string>
+
+    <!-- Unconsciousness -->
+    <string name="unconscious_step1">Check for breathing. If breathing, place in the recovery position.</string>
+    <string name="unconscious_do1">Keep the airway open.</string>
+    <string name="unconscious_dont1">Do not give anything by mouth.</string>
+
+    <!-- Seizure -->
+    <string name="seizure_step1">Protect the person from injury by clearing the area of hard or sharp objects.</string>
+    <string name="seizure_do1">Place something soft under their head.</string>
+    <string name="seizure_dont1">Do not hold the person down or put anything in their mouth.</string>
+
+    <!-- Allergic Reaction -->
+    <string name="allergy_step1">If the person has an EpiPen, help them use it immediately.</string>
+    <string name="allergy_do1">Call emergency services if they have trouble breathing.</string>
+    <string name="allergy_dont1">Do not wait to see if symptoms improve.</string>
+
+    <!-- Electrocution -->
+    <string name="electro_step1">Turn off the power source before touching the victim.</string>
+    <string name="electro_do1">Use a non-conductive object like wood to move the person away from the source.</string>
+    <string name="electro_dont1">Do not touch the person with bare hands if they are still in contact with the current.</string>
+
+    <!-- Drowning -->
+    <string name="drown_step1">Get the person out of the water and check for breathing.</string>
+    <string name="drown_do1">Begin CPR if they are not breathing.</string>
+    <string name="drown_dont1">Do not enter the water yourself if you are not a trained rescuer.</string>
+
+    <!-- Hypothermia -->
+    <string name="hypo_step1">Move the person to a warm place and remove wet clothing.</string>
+    <string name="hypo_do1">Wrap them in blankets and provide warm, non-alcoholic drinks.</string>
+    <string name="hypo_dont1">Do not use direct heat like hot water or a heating lamp.</string>
+
+    <!-- Heat Stroke -->
+    <string name="heat_step1">Move the person to a cool, shaded area immediately.</string>
+    <string name="heat_do1">Cool the person with wet cloths or a cool bath.</string>
+    <string name="heat_dont1">Do not give the person anything to drink if they are confused or unconscious.</string>
+
+    <!-- Eye Injury -->
+    <string name="eye_step1">For chemicals, flush the eye with clean water for at least 15 minutes.</string>
+    <string name="eye_do1">Cover the eye with a clean shield or cup.</string>
+    <string name="eye_dont1">Do not rub the eye or try to remove embedded objects.</string>
+
+    <!-- Head Injury -->
+    <string name="head_step1">Keep the person still and monitor their level of consciousness.</string>
+    <string name="head_do1">Apply pressure to any bleeding wounds unless a skull fracture is suspected.</string>
+    <string name="head_dont1">Do not move the person if a neck injury is possible.</string>
+
+    <!-- Chest Injury -->
+    <string name="chest_step1">Have the person sit in a position that makes breathing easiest.</string>
+    <string name="chest_do1">Cover open chest wounds with a sterile dressing.</string>
+    <string name="chest_dont1">Do not remove any objects impaled in the chest.</string>
+
+    <!-- Abdominal Injury -->
+    <string name="abd_step1">Have the person lie down with their knees slightly bent.</string>
+    <string name="abd_do1">Cover any protruding organs with a moist, sterile dressing.</string>
+    <string name="abd_dont1">Do not push any organs back into the abdomen.</string>
+
+    <!-- Shock -->
+    <string name="shock_step1">Lay the person down and elevate their legs about 12 inches.</string>
+    <string name="shock_do1">Keep the person warm and comfortable.</string>
+    <string name="shock_dont1">Do not give anything to eat or drink.</string>
+
+    <!-- Asthma Attack -->
+    <string name="asthma_step1">Help the person sit upright and use their rescue inhaler.</string>
+    <string name="asthma_do1">Keep the person calm and encourage slow breathing.</string>
+    <string name="asthma_dont1">Do not have the person lie down.</string>
+
+</resources>

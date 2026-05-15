@@ -1,0 +1,196 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:ns1="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="abd_do1">ಹೊರಬಂದ ಯಾವುದೇ ಅಂಗಗಳನ್ನು ತೇವಾಂಶವುಳ್ಳ, ಬರಡಾದ ಡ್ರೆಸ್ಸಿಂಗ್‌ನಿಂದ ಮುಚ್ಚಿ.</string>
+    <string name="abd_dont1">ಯಾವುದೇ ಅಂಗಗಳನ್ನು ಹೊಟ್ಟೆಯೊಳಗೆ ಹಿಂದಕ್ಕೆ ತಳ್ಳಬೇಡಿ.</string>
+    <string name="abd_step1">ವ್ಯಕ್ತಿಯ ಮೊಣಕಾಲುಗಳನ್ನು ಸ್ವಲ್ಪ ಬಗ್ಗಿಸಿ ಮಲಗುವಂತೆ ಮಾಡಿ.</string>
+    <string name="abdominal_injury">ಹೊಟ್ಟೆಯ ಗಾಯ</string>
+    <string name="addr_district">ಮುಖ್ಯ ರಸ್ತೆ, ಹುಬ್ಬಳ್ಳಿ</string>
+    <string name="addr_rural">ಸ್ಟೇಷನ್ ರಸ್ತೆ, ಧಾರವಾಡ</string>
+    <string name="addr_sdm">ಸತ್ತೂರು, ಧಾರವಾಡ</string>
+    <string name="allergic_reaction">ಅಲರ್ಜಿ ಪ್ರತಿಕ್ರಿಯೆ</string>
+    <string name="allergy_do1">ಅವರಿಗೆ ಉಸಿರಾಟದ ತೊಂದರೆ ಇದ್ದರೆ ತುರ್ತು ಸೇವೆಗಳಿಗೆ ಕರೆ ಮಾಡಿ.</string>
+    <string name="allergy_dont1">ರೋಗಲಕ್ಷಣಗಳು ಸುಧಾರಿಸುತ್ತವೆಯೇ ಎಂದು ನೋಡಲು ಕಾಯಬೇಡಿ.</string>
+    <string name="allergy_step1">ವ್ಯಕ್ತಿಯ ಬಳಿ ಎಪಿಪೆನ್ (EpiPen) ಇದ್ದರೆ, ಅದನ್ನು ತಕ್ಷಣ ಬಳಸಲು ಸಹಾಯ ಮಾಡಿ.</string>
+    <string name="ambulance">ಆಂಬ್ಯುಲೆನ್ಸ್</string>
+    <string name="app_name">ಪ್ರಥಮ ಚಿಕಿತ್ಸೆ</string>
+    <string name="asthma_attack">ಆಸ್ತಮಾ ದಾಳಿ</string>
+    <string name="asthma_do1">ವ್ಯಕ್ತಿಯನ್ನು ಶಾಂತವಾಗಿರಿಸಿ ಮತ್ತು ನಿಧಾನವಾಗಿ ಉಸಿರಾಡಲು ಪ್ರೋತ್ಸಾಹಿಸಿ.</string>
+    <string name="asthma_dont1">ವ್ಯಕ್ತಿಯನ್ನು ಮಲಗಿಸಬೇಡಿ.</string>
+    <string name="asthma_step1">ವ್ಯಕ್ತಿಯು ನೆಟ್ಟಗೆ ಕುಳಿತುಕೊಳ್ಳಲು ಮತ್ತು ಅವರ ಪಾರುಗಾಣಿಕಾ ಇನ್ಹೇಲರ್ ಬಳಸಲು ಸಹಾಯ ಮಾಡಿ.</string>
+    <string name="back">ಹಿಂದಕ್ಕೆ</string>
+    <string name="bleed_do1">ಸಾಧ್ಯವಾದರೆ ಗಾಯಗೊಂಡ ಭಾಗವನ್ನು ಹೃದಯದ ಮಟ್ಟಕ್ಕಿಂತ ಮೇಲೆ ಎತ್ತಿ ಹಿಡಿಯಿರಿ.</string>
+    <string name="bleed_dont1">ಬಟ್ಟೆಯು ರಕ್ತದಿಂದ ನೆನೆದರೆ ಅದನ್ನು ತೆಗೆಯಬೇಡಿ; ಅದರ ಮೇಲೆ ಇನ್ನೊಂದು ಬಟ್ಟೆ ಇರಿಸಿ.</string>
+    <string name="bleed_step1">ಶುದ್ಧವಾದ ಬಟ್ಟೆ ಅಥವಾ ಬ್ಯಾಂಡೇಜ್‌ನಿಂದ ಗಾಯದ ಮೇಲೆ ನೇರ ಒತ್ತಡ ಹಾಕಿ.</string>
+    <string name="burn_do1">ಗಾಯದ ಭಾಗವು ಉಬ್ಬುವ ಮೊದಲು ಆಭರಣಗಳು ಅಥವಾ ಬಿಗಿಯಾದ ವಸ್ತುಗಳನ್ನು ತೆಗೆದುಹಾಕಿ.</string>
+    <string name="burn_dont1">ಸುಟ್ಟ ಗಾಯಕ್ಕೆ ಬೆಣ್ಣೆ, ಐಸ್ ಅಥವಾ ಮುಲಾಮುಗಳನ್ನು ಹಚ್ಚಬೇಡಿ.</string>
+    <string name="burn_step1">ಕನಿಷ್ಠ 10 ನಿಮಿಷಗಳ ಕಾಲ ಹರಿಯುವ ತಣ್ಣನೆಯ (ತುಂಬಾ ಐಸ್ ಅಲ್ಲದ) ನೀರಿನಿಂದ ಸುಟ್ಟ ಗಾಯವನ್ನು ತಣಿಸಿ.</string>
+    <string name="burns">ಸುಟ್ಟ ಗಾಯಗಳು</string>
+    <string name="call">ಕರೆ ಮಾಡಿ</string>
+    <string name="call_emergency">108 ತುರ್ತು ಕರೆ ಮಾಡಿ</string>
+    <string msgid="881409763997275156" name="call_notification_answer_action">"ಉತ್ತರಿಸಿ"</string>
+    <string msgid="8793775615905189152" name="call_notification_answer_video_action">"ವೀಡಿಯೊ"</string>
+    <string msgid="3229508546291798546" name="call_notification_decline_action">"ನಿರಾಕರಿಸಿ"</string>
+    <string msgid="2659457946726154263" name="call_notification_hang_up_action">"ಕರೆ ಕೊನೆಗೊಳಿಸಿ"</string>
+    <string msgid="6107532579223922871" name="call_notification_incoming_text">"ಒಳಬರುವ ಕರೆ"</string>
+    <string msgid="8623827134497363134" name="call_notification_ongoing_text">"ಚಾಲ್ತಿಯಲ್ಲಿರುವ ಕರೆ"</string>
+    <string msgid="59049573811482460" name="call_notification_screening_text">"ಒಳಬರುವ ಕರೆಯನ್ನು ಸ್ಕ್ರೀನ್ ಮಾಡಲಾಗುತ್ತಿದೆ"</string>
+    <string name="change_language">ಭಾಷೆ ಬದಲಾಯಿಸಿ</string>
+    <string name="chest_do1">ಎದೆಯ ತೆರೆದ ಗಾಯಗಳನ್ನು ಬರಡಾದ ಡ್ರೆಸ್ಸಿಂಗ್‌ನಿಂದ ಮುಚ್ಚಿ.</string>
+    <string name="chest_dont1">ಎದೆಗೆ ಚುಚ್ಚಿದ ಯಾವುದೇ ವಸ್ತುಗಳನ್ನು ತೆಗೆಯಬೇಡಿ.</string>
+    <string name="chest_injury">ಎದೆಯ ಗಾಯ</string>
+    <string name="chest_step1">ಉಸಿರಾಟಕ್ಕೆ ಸುಲಭವಾಗುವ ಸ್ಥಿತಿಯಲ್ಲಿ ವ್ಯಕ್ತಿಯನ್ನು ಕುಳ್ಳಿರಿಸಿ.</string>
+    <string name="choking">ಉಸಿರುಗಟ್ಟುವಿಕೆ</string>
+    <string name="choking_do1">ವ್ಯಕ್ತಿಯು ಮುಂದಕ್ಕೆ ಬಾಗಿರುವುದನ್ನು ಖಚಿತಪಡಿಸಿಕೊಳ್ಳಿ.</string>
+    <string name="choking_do2">ವ್ಯಕ್ತಿಯ ಹಿಂದೆ ನಿಂತು ಅವರ ಸೊಂಟದ ಸುತ್ತ ನಿಮ್ಮ ತೋಳುಗಳನ್ನು ಸುತ್ತಿಕೊಳ್ಳಿ.</string>
+    <string name="choking_dont1">ವಸ್ತುವನ್ನು ನೋಡಲು ಸಾಧ್ಯವಾಗದಿದ್ದರೆ ಅದನ್ನು ತೆಗೆಯಲು ಕೈ ಹಾಕಬೇಡಿ.</string>
+    <string name="choking_dont2">ಶಿಶುಗಳ ಮೇಲೆ ಇದನ್ನು ಮಾಡಬೇಡಿ; ಬದಲಿಗೆ ಎದೆಯ ಮೇಲೆ ಒತ್ತಡ ಹಾಕಿ.</string>
+    <string name="choking_step1">ನಿಮ್ಮ ಅಂಗೈಯ ಹಿಂಭಾಗದಿಂದ ಭುಜದ ಎಲುಬುಗಳ ನಡುವೆ 5 ಬಾರಿ ಜೋರಾಗಿ ತಟ್ಟಿ.</string>
+    <string name="choking_step2">5 ಬಾರಿ ಹೊಟ್ಟೆಯ ಮೇಲೆ ಒತ್ತಡವನ್ನು ಹಾಕಿ (ಹೈಮ್ಲಿಚ್ ತಂತ್ರ).</string>
+    <string msgid="406453423630273620" name="close_drawer">"ನ್ಯಾವಿಗೇಷನ್‌ ಮೆನು ಮುಚ್ಚಿರಿ"</string>
+    <string msgid="7573152094250666567" name="close_sheet">"ಶೀಟ್ ಮುಚ್ಚಿರಿ"</string>
+    <string msgid="8038256446254964252" name="default_error_message">"ಅಮಾನ್ಯ ಇನ್‌ಪುಟ್"</string>
+    <string msgid="6312721426453364202" name="default_popup_window_title">"ಪಾಪ್-ಅಪ್ ವಿಂಡೋ"</string>
+    <string name="directions">ದಿಕ್ಕುಗಳು</string>
+    <string name="donts_label">ಮಾಡಬಾರದವುಗಳು:</string>
+    <string name="dos_label">ಮಾಡಬೇಕಾದವುಗಳು:</string>
+    <string msgid="1890207353314751437" name="dropdown_menu">"ಡ್ರಾಪ್‌ಡೌನ್ ಮೆನು"</string>
+    <string name="drown_do1">ಅವರು ಉಸಿರಾಡದಿದ್ದರೆ ಸಿಪಿಆರ್ (CPR) ಪ್ರಾರಂಭಿಸಿ.</string>
+    <string name="drown_dont1">ನೀವು ತರಬೇತಿ ಪಡೆದ ರಕ್ಷಕರಲ್ಲದಿದ್ದರೆ ನೀವೇ ನೀರಿಗೆ ಇಳಿಯಬೇಡಿ.</string>
+    <string name="drown_step1">ವ್ಯಕ್ತಿಯನ್ನು ನೀರಿನಿಂದ ಹೊರತಂದು ಉಸಿರಾಟವನ್ನು ಪರೀಕ್ಷಿಸಿ.</string>
+    <string name="drowning">ನೀರಲ್ಲಿ ಮುಳುಗುವುದು</string>
+    <string name="electro_do1">ವ್ಯಕ್ತಿಯನ್ನು ಮೂಲದಿಂದ ದೂರ ಸರಿಸಲು ಮರದಂತಹ ವಿದ್ಯುತ್ ಪ್ರವಾಹ ಮಾಡದ ವಸ್ತುವನ್ನು ಬಳಸಿ.</string>
+    <string name="electro_dont1">ವ್ಯಕ್ತಿಯು ಇನ್ನೂ ವಿದ್ಯುತ್ ಪ್ರವಾಹದ ಸಂಪರ್ಕದಲ್ಲಿದ್ದರೆ ಬರಿಗೈಯಿಂದ ಮುಟ್ಟಬೇಡಿ.</string>
+    <string name="electro_step1">ಬಲಿಪಶುವನ್ನು ಮುಟ್ಟುವ ಮೊದಲು ವಿದ್ಯುತ್ ಮೂಲವನ್ನು ಆಫ್ ಮಾಡಿ.</string>
+    <string name="electrocution">ವಿದ್ಯುತ್ ಸ್ಪರ್ಶ</string>
+    <string name="emergency_contacts">ತುರ್ತು ಸಂಪರ್ಕಗಳು</string>
+    <string name="emergency_prompt">ತುರ್ತು ಪರಿಸ್ಥಿತಿ ಏನು?</string>
+    <string name="eye_do1">ಕಣ್ಣನ್ನು ಸ್ವಚ್ಛವಾದ ಶೀಲ್ಡ್ ಅಥವಾ ಕಪ್‌ನಿಂದ ಮುಚ್ಚಿ.</string>
+    <string name="eye_dont1">ಕಣ್ಣನ್ನು ಉಜ್ಜಬೇಡಿ ಅಥವಾ ಒಳಗೆ ಹೋದ ವಸ್ತುಗಳನ್ನು ತೆಗೆಯಲು ಪ್ರಯತ್ನಿಸಬೇಡಿ.</string>
+    <string name="eye_injury">ಕಣ್ಣಿನ ಗಾಯ</string>
+    <string name="eye_step1">ರಾಸಾಯನಿಕಗಳಿದ್ದರೆ, ಕನಿಷ್ಠ 15 ನಿಮಿಷಗಳ ಕಾಲ ಕಣ್ಣನ್ನು ಶುದ್ಧ ನೀರಿನಿಂದ ತೊಳೆಯಿರಿ.</string>
+    <string name="fire">ಅಗ್ನಿಶಾಮಕ ದಳ</string>
+    <string name="fracture">ಮೂಳೆ ಮುರಿತ</string>
+    <string name="fracture_do1">ಊತವನ್ನು ಕಡಿಮೆ ಮಾಡಲು ಐಸ್ ಪ್ಯಾಕ್ ಹಚ್ಚಿ.</string>
+    <string name="fracture_dont1">ಕುತ್ತಿಗೆ ಅಥವಾ ಬೆನ್ನಿನ ಗಾಯದ ಶಂಕೆಯಿದ್ದರೆ ವ್ಯಕ್ತಿಯನ್ನು ಚಲಿಸಬೇಡಿ.</string>
+    <string name="fracture_step1">ಗಾಯಗೊಂಡ ಭಾಗವನ್ನು ಸ್ಥಿರವಾಗಿರಿಸಿ. ಮೂಳೆಯನ್ನು ಸರಿಹೊಂದಿಸಲು ಪ್ರಯತ್ನಿಸಬೇಡಿ.</string>
+    <string name="head_do1">ತಲೆಬುರುಡೆ ಮುರಿತದ ಶಂಕೆಯಿಲ್ಲದಿದ್ದರೆ ರಕ್ತಸ್ರಾವದ ಗಾಯಗಳಿಗೆ ಒತ್ತಡ ಹಾಕಿ.</string>
+    <string name="head_dont1">ಕುತ್ತಿಗೆಯ ಗಾಯದ ಸಾಧ್ಯತೆಯಿದ್ದರೆ ವ್ಯಕ್ತಿಯನ್ನು ಚಲಿಸಬೇಡಿ.</string>
+    <string name="head_injury">ತಲೆಗೆ ಗಾಯ</string>
+    <string name="head_step1">ವ್ಯಕ್ತಿಯನ್ನು ಸ್ಥಿರವಾಗಿರಿಸಿ ಮತ್ತು ಅವರ ಪ್ರಜ್ಞೆಯ ಮಟ್ಟವನ್ನು ಗಮನಿಸಿ.</string>
+    <string name="heart_attack">ಹೃದಯಾಘಾತ</string>
+    <string name="heart_do1">ಯಾವುದೇ ಬಿಗಿಯಾದ ಬಟ್ಟೆಗಳನ್ನು ಸಡಿಲಗೊಳಿಸಿ.</string>
+    <string name="heart_dont1">ವ್ಯಕ್ತಿಯನ್ನು ಏಕಾಂಗಿಯಾಗಿ ಬಿಡಬೇಡಿ.</string>
+    <string name="heart_step1">ತಕ್ಷಣ ತುರ್ತು ಸಹಾಯಕ್ಕಾಗಿ ಕರೆ ಮಾಡಿ ಮತ್ತು ವ್ಯಕ್ತಿಯನ್ನು ಕುಳಿತುಕೊಳ್ಳಲು ಹೇಳಿ.</string>
+    <string name="heat_do1">ಒದ್ದೆ ಬಟ್ಟೆ ಅಥವಾ ತಣ್ಣನೆಯ ನೀರಿನಿಂದ ವ್ಯಕ್ತಿಯನ್ನು ತಂಪಾಗಿಸಿ.</string>
+    <string name="heat_dont1">ವ್ಯಕ್ತಿಯು ಗೊಂದಲದಲ್ಲಿದ್ದರೆ ಅಥವಾ ಪ್ರಜ್ಞಾಹೀನರಾಗಿದ್ದರೆ ಕುಡಿಯಲು ಏನನ್ನೂ ಕೊಡಬೇಡಿ.</string>
+    <string name="heat_step1">ತಕ್ಷಣ ವ್ಯಕ್ತಿಯನ್ನು ತಂಪಾದ, ನೆರಳಿನ ಜಾಗಕ್ಕೆ ಸರಿಸಿ.</string>
+    <string name="heat_stroke">ಬಿಸಿಲ ಏಟು</string>
+    <string name="hosp_district">ಜಿಲ್ಲಾ ಆಸ್ಪತ್ರೆ</string>
+    <string name="hosp_rural">ಗ್ರಾಮೀಣ ಆರೋಗ್ಯ ಕೇಂದ್ರ</string>
+    <string name="hosp_sdm">ಎಸ್‌ಡಿಎಂ ವೈದ್ಯಕೀಯ ಕಾಲೇಜು</string>
+    <string name="hypo_do1">ಅವರನ್ನು ಹೊದಿಕೆಗಳಿಂದ ಸುತ್ತಿ ಮತ್ತು ಬೆಚ್ಚಗಿನ, ಆಲ್ಕೋಹಾಲ್ ರಹಿತ ಪಾನೀಯಗಳನ್ನು ನೀಡಿ.</string>
+    <string name="hypo_dont1">ಬಿಸಿ ನೀರು ಅಥವಾ ಹೀಟಿಂಗ್ ಲ್ಯಾಂಪ್‌ನಂತಹ ನೇರ ಶಾಖವನ್ನು ಬಳಸಬೇಡಿ.</string>
+    <string name="hypo_step1">ವ್ಯಕ್ತಿಯನ್ನು ಬೆಚ್ಚಗಿನ ಸ್ಥಳಕ್ಕೆ ಸರಿಸಿ ಮತ್ತು ಒದ್ದೆಯಾದ ಬಟ್ಟೆಗಳನ್ನು ತೆಗೆದುಹಾಕಿ.</string>
+    <string name="hypothermia">ಲಘು ಉಷ್ಣತೆ (ಹೈಪೋಥರ್ಮಿಯಾ)</string>
+    <string msgid="6827826412747255547" name="in_progress">"ಪ್ರಗತಿಯಲ್ಲಿದೆ"</string>
+    <string msgid="7933458017204019916" name="indeterminate">"ಭಾಗಶಃ ಪರೀಕ್ಷಿಸಲಾಗಿದೆ"</string>
+    <string name="instructions_label">ಸೂಚನೆಗಳು:</string>
+    <string name="listen">ಕೇಳಿ</string>
+    <string msgid="2988463736136100848" name="m3c_bottom_sheet_collapse_description">"ಕೆಳಭಾಗದ ಶೀಟ್ ಅನ್ನು ಕುಗ್ಗಿಸಿ"</string>
+    <string msgid="1555567894577437024" name="m3c_bottom_sheet_dismiss_description">"ಕೆಳಭಾಗದ ಶೀಟ್ ಅನ್ನು ವಜಾಗೊಳಿಸಿ"</string>
+    <string msgid="8403354765404029791" name="m3c_bottom_sheet_drag_handle_description">"ಹ್ಯಾಂಡಲ್ ಡ್ರ್ಯಾಗ್ ಮಾಡಿ"</string>
+    <string msgid="6670819569745899763" name="m3c_bottom_sheet_expand_description">"ಕೆಳಭಾಗದ ಶೀಟ್ ಅನ್ನು ವಿಸ್ತರಿಸಿ"</string>
+    <string msgid="3010635850035863127" name="m3c_bottom_sheet_pane_title">"ಕೆಳಭಾಗದ ಶೀಟ್"</string>
+    <string msgid="8166741421776570875" name="m3c_date_input_headline">"ನಮೂದಿಸಿದ ದಿನಾಂಕ"</string>
+    <string msgid="229313757840775812" name="m3c_date_input_headline_description">"ನಮೂದಿಸಿದ ದಿನಾಂಕ: %1$s"</string>
+    <string msgid="6116910750161463197" name="m3c_date_input_invalid_for_pattern">"ನಿರೀಕ್ಷಿಸಿದ ಪ್ಯಾಟರ್ನ್‌ನೊಂದಿಗೆ ದಿನಾಂಕ ಹೊಂದಾಣಿಕೆಯಾಗುತ್ತಿಲ್ಲ: %1$s"</string>
+    <string msgid="2521768508935305279" name="m3c_date_input_invalid_not_allowed">"ದಿನಾಂಕವನ್ನು ಅನುಮತಿಸಲಾಗುವುದಿಲ್ಲ: %1$s"</string>
+    <string msgid="7052898923934555305" name="m3c_date_input_invalid_year_range">"ದಿನಾಂಕವು ನಿರೀಕ್ಷಿಸಿದ ವರ್ಷದ ವ್ಯಾಪ್ತಿಯನ್ನು ಮೀರಿದೆ %1$s - %2$s"</string>
+    <string msgid="2895559812010326913" name="m3c_date_input_label">"ದಿನಾಂಕ"</string>
+    <string msgid="1237013946323089826" name="m3c_date_input_no_input_description">"ಯಾವುದೂ ಅಲ್ಲ"</string>
+    <string msgid="7306227249789210568" name="m3c_date_input_title">"ದಿನಾಂಕ ಆಯ್ಕೆಮಾಡಿ"</string>
+    <string msgid="7605002211875882969" name="m3c_date_picker_headline">"ಆಯ್ಕೆಮಾಡಲಾದ ದಿನಾಂಕ"</string>
+    <string msgid="3664277305226978227" name="m3c_date_picker_headline_description">"ಪ್ರಸ್ತುತ ಆಯ್ಕೆ: %1$s"</string>
+    <string msgid="8436650776581492840" name="m3c_date_picker_navigate_to_year_description">"%1$s ವರ್ಷಕ್ಕೆ ನ್ಯಾವಿಗೇಟ್ ಮಾಡಿ"</string>
+    <string msgid="5811000998184572395" name="m3c_date_picker_no_selection_description">"ಯಾವುದೂ ಅಲ್ಲ"</string>
+    <string msgid="7813882352367152251" name="m3c_date_picker_scroll_to_earlier_years">"ಹಿಂದಿನ ವರ್ಷಗಳನ್ನು ತೋರಿಸಲು ಸ್ಕ್ರಾಲ್‌ ಮಾಡಿ"</string>
+    <string msgid="5727367015496556177" name="m3c_date_picker_scroll_to_later_years">"ನಂತರದ ವರ್ಷಗಳನ್ನು ತೋರಿಸಲು ಸ್ಕ್ರಾಲ್ ಮಾಡಿ"</string>
+    <string msgid="1804346892470238807" name="m3c_date_picker_switch_to_calendar_mode">"ಕ್ಯಾಲೆಂಡರ್ ಇನ್‌ಪುಟ್ ಮೋಡ್‌ಗೆ ಬದಲಿಸಿ"</string>
+    <string msgid="395627960681594326" name="m3c_date_picker_switch_to_day_selection">"ವರ್ಷವನ್ನು ಆಯ್ಕೆಮಾಡಲು ಸ್ವೈಪ್ ಮಾಡಿ ಅಥವಾ ದಿನವನ್ನು ಆಯ್ಕೆಮಾಡಲು ಹಿಂತಿರುಗಲು ಟ್ಯಾಪ್ ಮಾಡಿ"</string>
+    <string msgid="2219746470065162704" name="m3c_date_picker_switch_to_input_mode">"ಪಠ್ಯ ಇನ್‌ಪುಟ್ ಮೋಡ್‌ಗೆ ಬದಲಿಸಿ"</string>
+    <string msgid="7142101321095356500" name="m3c_date_picker_switch_to_next_month">"ಮುಂದಿನ ತಿಂಗಳಿಗೆ ಬದಲಿಸಿ"</string>
+    <string msgid="228438865139394590" name="m3c_date_picker_switch_to_previous_month">"ಹಿಂದಿನ ತಿಂಗಳಿಗೆ ಬದಲಿಸಿ"</string>
+    <string msgid="791651718641787594" name="m3c_date_picker_switch_to_year_selection">"ವರ್ಷವನ್ನು ಆಯ್ಕೆ ಮಾಡಲು ಬದಲಿಸಿ"</string>
+    <string msgid="7430790972741451689" name="m3c_date_picker_title">"ದಿನಾಂಕ ಆಯ್ಕೆಮಾಡಿ"</string>
+    <string msgid="3199387177749801575" name="m3c_date_picker_today_description">"ಇಂದು"</string>
+    <string msgid="2068382232816991922" name="m3c_date_picker_year_picker_pane_title">"ವರ್ಷದ ಪಿಕರ್ ಗೋಚರಿಸುತ್ತದೆ"</string>
+    <string msgid="3190049423327661366" name="m3c_date_range_input_invalid_range_input">"ದಿನಾಂಕ ವ್ಯಾಪ್ತಿಯ ಇನ್‌ಪುಟ್ ಅಮಾನ್ಯವಾಗಿದೆ"</string>
+    <string msgid="3148384720560189467" name="m3c_date_range_input_title">"ದಿನಾಂಕಗಳನ್ನು ನಮೂದಿಸಿ"</string>
+    <string msgid="2138321128465719402" name="m3c_date_range_picker_day_in_range">"ವ್ಯಾಪ್ತಿಯಲ್ಲಿದೆ"</string>
+    <string msgid="4947636797751277713" name="m3c_date_range_picker_end_headline">"ಅಂತಿಮ ದಿನಾಂಕ"</string>
+    <string msgid="602077859540990149" name="m3c_date_range_picker_scroll_to_next_month">"ಮುಂದಿನ ತಿಂಗಳನ್ನು ತೋರಿಸಲು ಸ್ಕ್ರಾಲ್ ಮಾಡಿ"</string>
+    <string msgid="4592174524846109496" name="m3c_date_range_picker_scroll_to_previous_month">"ಹಿಂದಿನ ತಿಂಗಳನ್ನು ತೋರಿಸಲು ಸ್ಕ್ರಾಲ್‌ ಮಾಡಿ"</string>
+    <string msgid="4665981448952749820" name="m3c_date_range_picker_start_headline">"ಪ್ರಾರಂಭ ದಿನಾಂಕ"</string>
+    <string msgid="3134165431120340385" name="m3c_date_range_picker_title">"ದಿನಾಂಕಗಳನ್ನು ಆಯ್ಕೆಮಾಡಿ"</string>
+    <string msgid="7617233117134790350" name="m3c_dialog">"ಡೈಲಾಗ್"</string>
+    <string msgid="3177828188723359358" name="m3c_dropdown_menu_collapsed">"ಕುಗ್ಗಿಸಲಾಗಿದೆ"</string>
+    <string msgid="2360841780724299882" name="m3c_dropdown_menu_expanded">"ವಿಸ್ತರಿಸಲಾಗಿದೆ"</string>
+    <string msgid="6152806324422087846" name="m3c_search_bar_search">"ಹುಡುಕಿ"</string>
+    <string msgid="6152755701819882931" name="m3c_snackbar_dismiss">"ವಜಾಗೊಳಿಸಿ"</string>
+    <string msgid="7655536806087401899" name="m3c_suggestions_available">"ಸಲಹೆಗಳನ್ನು ಕೆಳಗೆ ನೀಡಲಾಗಿದೆ"</string>
+    <string msgid="2786685010796619560" name="m3c_time_picker_am">"AM"</string>
+    <string msgid="2349193472625211372" name="m3c_time_picker_hour">"ಗಂಟೆ"</string>
+    <string msgid="9179527532316922345" name="m3c_time_picker_hour_24h_suffix">"%1$d ಗಂಟೆ"</string>
+    <string msgid="8876759303332837035" name="m3c_time_picker_hour_selection">"ಸಮಯವನ್ನು ಆಯ್ಕೆಮಾಡಿ"</string>
+    <string msgid="3458167507790628988" name="m3c_time_picker_hour_suffix">"%1$d ಓ ಕ್ಲಾಕ್"</string>
+    <string msgid="6973808109666874069" name="m3c_time_picker_hour_text_field">"ಗಂಟೆಯವರೆಗೆ"</string>
+    <string msgid="4313071914266462005" name="m3c_time_picker_minute">"ನಿಮಿಷ"</string>
+    <string msgid="4699133535056739733" name="m3c_time_picker_minute_selection">"ನಿಮಿಷಗಳನ್ನು ಆಯ್ಕೆಮಾಡಿ"</string>
+    <string msgid="5064177921781937179" name="m3c_time_picker_minute_suffix">"%1$d ನಿಮಿಷಗಳು"</string>
+    <string msgid="7661234488295443182" name="m3c_time_picker_minute_text_field">"ನಿಮಿಷಗಳವರೆಗೆ"</string>
+    <string msgid="5865171949528594571" name="m3c_time_picker_period_toggle_description">"AM ಅಥವಾ PM ಆಯ್ಕೆಮಾಡಿ"</string>
+    <string msgid="6616362054113087709" name="m3c_time_picker_pm">"PM"</string>
+    <string msgid="1805687647081129904" name="m3c_tooltip_long_press_label">"ಟೂಲ್‌ಟಿಪ್ ಅನ್ನು ತೋರಿಸಿ"</string>
+    <string msgid="5460405025248574620" name="m3c_tooltip_pane_description">"ಟೂಲ್‌ಟಿಪ್"</string>
+    <string msgid="542007171693138492" name="navigation_menu">"ನ್ಯಾವಿಗೇಶನ್‌ ಮೆನು"</string>
+    <string name="nearby_hospitals">ಹತ್ತಿರದ ಆಸ್ಪತ್ರೆಗಳು</string>
+    <string name="nearest_medical_centers">ಹತ್ತಿರದ ವೈದ್ಯಕೀಯ ಕೇಂದ್ರಗಳು</string>
+    <string msgid="6610465462668679431" name="not_selected">"ಆಯ್ಕೆ ಮಾಡಿಲ್ಲ"</string>
+    <string msgid="875452955155264703" name="off">"ಆಫ್ ಆಗಿದೆ"</string>
+    <string msgid="8655164131929253426" name="on">"ಆನ್ ಆಗಿದೆ"</string>
+    <string name="poison_do1">ಗುರುತಿಸಲು ಆ ವಸ್ತುವಿನ ಡಬ್ಬಿಯನ್ನು ಇಟ್ಟುಕೊಳ್ಳಿ.</string>
+    <string name="poison_dont1">ವೃತ್ತಿಪರರು ಹೇಳದ ಹೊರತು ವಾಂತಿ ಮಾಡಿಸಲು ಪ್ರಯತ್ನಿಸಬೇಡಿ.</string>
+    <string name="poison_step1">ನುಂಗಿದ ವಸ್ತುವನ್ನು ಗುರುತಿಸಿ ಮತ್ತು ವಿಷ ನಿಯಂತ್ರಣ ಕೇಂದ್ರಕ್ಕೆ ಕರೆ ಮಾಡಿ.</string>
+    <string name="poisoning">ವಿಷ ಸೇವನೆ</string>
+    <string name="police">ಪೊಲೀಸ್</string>
+    <string msgid="5941395253238309765" name="range_end">"ಶ್ರೇಣಿಯ ಅಂತ್ಯ"</string>
+    <string msgid="7097486360902471446" name="range_start">"ಶ್ರೇಣಿಯ ಪ್ರಾರಂಭ"</string>
+    <string name="seizure">ಫಿಟ್ಸ್ (ಸೆಳೆತ)</string>
+    <string name="seizure_do1">ಅವರ ತಲೆಯ ಕೆಳಗೆ ಮೃದುವಾದದ್ದನ್ನು ಇರಿಸಿ.</string>
+    <string name="seizure_dont1">ವ್ಯಕ್ತಿಯನ್ನು ಹಿಡಿದಿಡಬೇಡಿ ಅಥವಾ ಅವರ ಬಾಯಿಗೆ ಏನನ್ನೂ ಹಾಕಬೇಡಿ.</string>
+    <string name="seizure_step1">ಗಟ್ಟಿಯಾದ ಅಥವಾ ಚೂಪಾದ ವಸ್ತುಗಳನ್ನು ದೂರ ಸರಿಸಿ ವ್ಯಕ್ತಿಯನ್ನು ಗಾಯದಿಂದ ರಕ್ಷಿಸಿ.</string>
+    <string msgid="6043586758067023" name="selected">"ಆಯ್ಕೆಮಾಡಲಾಗಿದೆ"</string>
+    <string name="severe_bleeding">ತೀವ್ರ ರಕ್ತಸ್ರಾವ</string>
+    <string name="shock">ಆಘಾತ (ಶಾಕ್)</string>
+    <string name="shock_do1">ವ್ಯಕ್ತಿಯನ್ನು ಬೆಚ್ಚಗೆ ಮತ್ತು ಆರಾಮವಾಗಿ ಇರಿಸಿ.</string>
+    <string name="shock_dont1">ತಿನ್ನಲು ಅಥವಾ ಕುಡಿಯಲು ಏನನ್ನೂ ಕೊಡಬೇಡಿ.</string>
+    <string name="shock_step1">ವ್ಯಕ್ತಿಯನ್ನು ಮಲಗಿಸಿ ಮತ್ತು ಅವರ ಕಾಲುಗಳನ್ನು ಸುಮಾರು 12 ಇಂಚುಗಳಷ್ಟು ಎತ್ತರಿಸಿ.</string>
+    <string name="snake_bite">ಹಾವು ಕಡಿತ</string>
+    <string name="snake_do1">ಕಚ್ಚಿದ ಭಾಗವನ್ನು ಹೃದಯದ ಮಟ್ಟಕ್ಕಿಂತ ಕೆಳಗೆ ಇರಿಸಿ.</string>
+    <string name="snake_do2">ಸಾಧ್ಯವಾದರೆ ಹಾವಿನ ನೋಟವನ್ನು ಗಮನಿಸಿ, ಆದರೆ ಅದನ್ನು ಹಿಡಿಯಲು ಪ್ರಯತ್ನಿಸಬೇಡಿ.</string>
+    <string name="snake_dont1">ಬ್ಯಾಂಡೇಜ್ ಅಥವಾ ಟೂರ್ನಿಕೆಟ್ ಬಳಸಬೇಡಿ ಅಥವಾ ಗಾಯವನ್ನು ಕತ್ತರಿಸಬೇಡಿ.</string>
+    <string name="snake_dont2">ವಿಷವನ್ನು ಹೀರಿ ತೆಗೆಯಲು ಪ್ರಯತ್ನಿಸಬೇಡಿ.</string>
+    <string name="snake_step1">ವ್ಯಕ್ತಿಯನ್ನು ಶಾಂತವಾಗಿ ಮತ್ತು ಸ್ಥಿರವಾಗಿರಿಸಿ. ಚಲನೆಯು ವಿಷವು ವೇಗವಾಗಿ ಹರಡಲು ಕಾರಣವಾಗಬಹುದು.</string>
+    <string name="snake_step2">ಆ ಭಾಗವು ಉಬ್ಬುವ ಸಾಧ್ಯತೆಯಿರುವುದರಿಂದ ಯಾವುದೇ ಉಂಗುರಗಳು ಅಥವಾ ಬಿಗಿಯಾದ ಬಟ್ಟೆಗಳನ್ನು ತೆಗೆದುಹಾಕಿ.</string>
+    <string msgid="6277540029070332960" name="status_bar_notification_info_overflow">"999+"</string>
+    <string name="step_format">ಹಂತ %1$d</string>
+    <string msgid="2561197295334830845" name="switch_role">"ಬದಲಿಸಿ"</string>
+    <string msgid="1672349317127674378" name="tab">"ಟ್ಯಾಬ್"</string>
+    <string msgid="5946805113151406391" name="template_percent">"<ns1:g id="PERCENTAGE">%1$d</ns1:g> ಶೇಕಡಾ."</string>
+    <string msgid="3765533235322692011" name="tooltip_description">"ಟೂಲ್‌ಟಿಪ್"</string>
+    <string msgid="3124740595719787496" name="tooltip_label">"ಟೂಲ್‌ಟಿಪ್ ಅನ್ನು ತೋರಿಸಿ"</string>
+    <string name="unconscious_do1">ಉಸಿರಾಟದ ದಾರಿಯನ್ನು ಮುಕ್ತವಾಗಿಡಿ.</string>
+    <string name="unconscious_dont1">ಬಾಯಿಯ ಮೂಲಕ ಏನನ್ನೂ ಕೊಡಬೇಡಿ.</string>
+    <string name="unconscious_step1">ಉಸಿರಾಟವನ್ನು ಪರೀಕ್ಷಿಸಿ. ಉಸಿರಾಡುತ್ತಿದ್ದರೆ, ಚೇತರಿಕೆ ಸ್ಥಿತಿಯಲ್ಲಿ (ಪಕ್ಕಕ್ಕೆ ಮಲಗಿಸಿ) ಇರಿಸಿ.</string>
+    <string name="unconsciousness">ಪ್ರಜ್ಞಾಹೀನತೆ</string>
+</resources>

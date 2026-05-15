@@ -1,0 +1,62 @@
+# Gradle
+.gradle/
+/build/
+
+# Local configuration
+local.properties
+.DS_Store
+.idea/
+.vscode/
+*.iml
+*.iws
+*.ipr
+
+# Android Studio specific
+*.apk
+*.ap_
+*.aab
+*.aar
+*.so
+*.dex
+*.class
+*.jar
+*.keystore
+*.jks
+
+# Log files
+*.log
+
+# Crashlytics
+crashlytics-build.properties
+
+# Kotlin
+*.kotlin_module
+
+# NPM / Yarn
+node_modules/
+package-lock.json
+yarn.lock
+
+# Other
+*.zip
+*.rar
+*.7z
+
+# Added from existing .gitignore
+logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+dist
+dist-ssr
+*.local
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# Java memory dump files
+*.hprof
